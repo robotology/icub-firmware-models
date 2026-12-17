@@ -73,6 +73,11 @@ AmcfocInitConf(1).motor.thermal_time_constant = single(0);
 AmcfocInitConf(1).motor.hall_sensors_offset = single(0);
 AmcfocInitConf(1).motor.hall_sensors_swapBC = boolean(false);
 AmcfocInitConf(1).motor.reference_encoder = ReferenceEncoder.Motor;
+AmcfocInitConf(1).calibration = struct;
+AmcfocInitConf(1).calibration.watchdog_time = 60;
+AmcfocInitConf(1).calibration.v_threshold = 10;
+AmcfocInitConf(1).calibration.tzeroalign = 100;
+AmcfocInitConf(1).calibration.talign = 1;
 
 AmcfocInitConf(2) = AmcfocInitConf(1);
 
