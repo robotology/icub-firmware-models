@@ -74,4 +74,9 @@ Amcmj1InitConf(1).motor.hall_sensors_offset = single(30);
 Amcmj1InitConf(1).motor.hall_sensors_swapBC = boolean(true);
 Amcmj1InitConf(1).motor.reference_encoder = ReferenceEncoder.Motor;
 
+Amcmj1InitConf(1).calibration = struct;
+Amcmj1InitConf(1).calibration.watchdog_time = 60;
+Amcmj1InitConf(1).calibration.v_threshold = 10;
+Amcmj1InitConf(1).calibration.tzeroalign = 100;
+Amcmj1InitConf(1).calibration.talign = 1;
 update_initial_actuators_config("amcmj1.sldd", "Amcmj1InitConf", Amcmj1InitConf);

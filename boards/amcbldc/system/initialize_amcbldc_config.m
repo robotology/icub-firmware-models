@@ -71,5 +71,10 @@ AmcbldcInitConf(1).motor.thermal_time_constant = single(0);
 AmcbldcInitConf(1).motor.hall_sensors_offset = single(30);
 AmcbldcInitConf(1).motor.hall_sensors_swapBC = boolean(true);
 AmcbldcInitConf(1).motor.reference_encoder = ReferenceEncoder.Motor;
+AmcbldcInitConf(1).calibration = struct;
+AmcbldcInitConf(1).calibration.watchdog_time = 60;
+AmcbldcInitConf(1).calibration.v_threshold = 10;
+AmcbldcInitConf(1).calibration.tzeroalign = 100;
+AmcbldcInitConf(1).calibration.talign = 1;
 
 update_initial_actuators_config("amcbldc.sldd", "AmcbldcInitConf", AmcbldcInitConf);
