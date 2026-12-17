@@ -1,3 +1,6 @@
+% Copyright (C) 2026 Fondazione Istituto Italiano di Tecnologia (IIT)
+% All Rights Reserved.
+
 function annotateAmcmj1InitConf(modelName, buildFolder)
 % Add field-name comments to the generated Amcmj1InitConf initializer.
 if nargin < 2
